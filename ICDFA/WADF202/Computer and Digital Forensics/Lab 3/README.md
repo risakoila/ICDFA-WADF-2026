@@ -7,9 +7,8 @@ Digital forensics lab report and supporting screenshots. The lab examines raw fi
 ```
 .
 ├── README.md
-├── Lab3_Data_Carving_Report.pdf     # final report
-├── Lab3_Data_Carving_Report.docx    # editable version
-└── screenshots/                     # 76 screenshots named by lab part and figure number
+├── Lab3 Data Carving Report.pdf     # final report
+└── screenshots/                   
 ```
 
 The evidence files themselves are not stored here (they are large training files). Download them from the sources below.
