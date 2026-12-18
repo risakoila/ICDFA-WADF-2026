@@ -8,6 +8,7 @@ Digital forensics lab report and supporting screenshots. The lab examines raw fi
 .
 ├── README.md
 ├── Lab3 Data Carving Report.pdf     # final report
+├── lab3_evidence
 └── screenshots/                   
 ```
 
